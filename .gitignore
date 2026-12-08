@@ -1,0 +1,56 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+.venv*/
+venv/
+env/
+
+# Build / packaging
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+
+# Logs, checkpoints, rendered videos, and large simulation assets
+logs/
+outputs/
+runs/
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.mp4
+*.avi
+*.mkv
+*.log
+MUJOCO_LOG.TXT
+wandb/
+tensorboard/
+
+# Large binary meshes / datasets (keep tiny H2 config assets in assets/h2_dex5/)
+data/
+*.usd
+*.usda
+*.usdc
+*.obj
+*.stl
+*.STL
+*.mjb
+*.npz
+*.h5
+*.hdf5
+*.pkl
+*.zip
+*.tar.gz
+
+# OS / editor artifacts
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*.tmp

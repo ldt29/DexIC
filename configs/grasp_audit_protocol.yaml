@@ -1,0 +1,38 @@
+# DexIC Operational Interaction Verification & 200 Hz Physical Grasp Audit Protocol
+# Matches Main Paper Sec. 4.1 and Supplementary Sec. A.3 & C.1.
+
+operational_verification:
+  control_dt_s: 0.02
+  physics_substeps_per_step: 4
+  state_continuity_tol: 1.0e-5
+  lift_min_rise_m: 0.05
+  raised_mesh_clearance_m: 0.02
+  min_raised_contact_frames: 10
+  min_raised_contact_fraction: 0.20
+  contact_force_threshold_N: 1.0
+  wrist_rel_speed_threshold_m_s: 0.20
+  min_wrist_speed_fraction: 0.20
+  max_object_pos_err_m: 0.25
+  max_final_ori_err_rad: 0.50
+  h2:
+    min_root_height_m: 0.45
+    min_root_up_z: 0.70
+  g1:
+    min_root_height_m: 0.40
+    min_root_up_z: 0.50
+
+physical_grasp_audit_200hz:
+  grade_a:
+    min_raised_samples: 10
+    min_opposed_contact_fraction: 0.80
+    thumb_finger_opposition_angle_deg: 90.0
+    bimanual_opposition_angle_deg: 120.0
+    min_finger_palm_upward_load_fraction: 0.80
+    max_arm_body_upward_load_fraction: 0.10
+    max_hand_object_penetration_m: 0.005
+    require_complete_substeps: true
+  grade_c_disqualifiers:
+    min_hand_contact_fraction_lifted: 0.20
+    max_arm_body_upward_load_fraction: 0.50
+    deep_penetration_m: 0.020
+    max_deep_penetration_fraction_lifted: 0.10

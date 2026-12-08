@@ -1,0 +1,47 @@
+# DexIC Differentiable World-Model Training Configuration (Unitree H2 + Dex5)
+robot: h2_dex5
+active_dofs: 61          # 29 body + 32 active finger joints
+coupled_finger_dofs: 8   # mechanically coupled passive finger followers
+control_hz: 50
+physics_substeps: 4      # 5 ms physics substeps (200 Hz)
+
+simulation:
+  num_envs: 128
+  max_episode_steps: 500
+  enable_self_collision: false  # set DEXIC_ENABLE_SELF_COLLISION=1 for self-collision mode
+
+world_model:
+  hidden_dims: [2048, 2048, 2048]
+  activation: silu
+  layer_norm: true
+  prediction_horizon_k: 8
+  ablation_mode: FULL    # FULL | NO_OBJ_GRAD | NO_OBJ_WM
+
+policy_optimization:
+  algorithm: shac
+  imagination_horizon: 32
+  gamma: 0.99
+  lr: 3.0e-4
+  wm_batch_size: 256
+  pi_batch_size: 256
+  obs_history_steps: 10
+  goal_lookahead_steps: 10
+  amp: bf16
+
+contact_objectives:
+  variant: SCALE         # NONE | V1 | V2 | SCALE | SCALE_DIST
+  scale_weight: 4.34
+  proximity_sigma_m: 0.015
+  termination_object_err_m: 0.50  # 0.25 during strict evaluation
+
+categories:
+  - largebox
+  - smallbox
+  - floorlamp
+  - clothesstand
+  - tripod
+  - woodchair
+  - whitechair
+  - largetable
+  - smalltable
+  - trashcan

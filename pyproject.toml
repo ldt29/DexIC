@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dexic"
+version = "0.1.0"
+description = "DexIC: Dexterous Humanoid Agile Object Interaction Control and Skill Composition via World Models"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.24",
+    "scipy>=1.10",
+    "torch>=2.2",
+]
+
+[project.optional-dependencies]
+sim = [
+    "mujoco>=3.2",
+    "trimesh>=4.0",
+]
+data = [
+    "coacd>=1.0",
+    "trimesh>=4.0",
+]
+dev = [
+    "pytest>=8.0",
+]
+
+[tool.setuptools.packages.find]
+include = ["dexic*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

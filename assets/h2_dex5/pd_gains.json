@@ -1,0 +1,1130 @@
+{
+  "left_hip_pitch_joint": {
+    "source_actuator_joint": "left_hip_pitch_joint",
+    "stiffness": 200,
+    "damping": 4,
+    "effort_limit": 360,
+    "armature": 0.01,
+    "control_range": [
+      -2.4526,
+      2.77542
+    ],
+    "velocity_limit": 20.0,
+    "position_limit": [
+      -2.4526,
+      2.77542
+    ]
+  },
+  "right_hip_pitch_joint": {
+    "source_actuator_joint": "right_hip_pitch_joint",
+    "stiffness": 200,
+    "damping": 4,
+    "effort_limit": 360,
+    "armature": 0.01,
+    "control_range": [
+      -2.4526,
+      2.77542
+    ],
+    "velocity_limit": 20.0,
+    "position_limit": [
+      -2.4526,
+      2.77542
+    ]
+  },
+  "waist_yaw_joint": {
+    "source_actuator_joint": "waist_yaw_joint",
+    "stiffness": 150,
+    "damping": 3,
+    "effort_limit": 120,
+    "armature": 0.01,
+    "control_range": [
+      -1.7453,
+      1.7453
+    ],
+    "velocity_limit": 28.375,
+    "position_limit": [
+      -1.7453,
+      1.7453
+    ]
+  },
+  "left_hip_roll_joint": {
+    "source_actuator_joint": "left_hip_roll_joint",
+    "stiffness": 200,
+    "damping": 4,
+    "effort_limit": 360,
+    "armature": 0.01,
+    "control_range": [
+      -0.467441,
+      2.16886
+    ],
+    "velocity_limit": 20.0,
+    "position_limit": [
+      -0.467441,
+      2.16886
+    ]
+  },
+  "right_hip_roll_joint": {
+    "source_actuator_joint": "right_hip_roll_joint",
+    "stiffness": 200,
+    "damping": 4,
+    "effort_limit": 360,
+    "armature": 0.01,
+    "control_range": [
+      -2.16886,
+      0.467441
+    ],
+    "velocity_limit": 20.0,
+    "position_limit": [
+      -2.16886,
+      0.467441
+    ]
+  },
+  "waist_roll_joint": {
+    "source_actuator_joint": "torso_constraint_R_joint",
+    "stiffness": 150,
+    "damping": 3,
+    "effort_limit": 120,
+    "armature": 0.01,
+    "control_range": [
+      -0.5236,
+      0.5236
+    ],
+    "velocity_limit": 28.375,
+    "position_limit": [
+      -0.5236,
+      0.5236
+    ]
+  },
+  "left_hip_yaw_joint": {
+    "source_actuator_joint": "left_hip_yaw_joint",
+    "stiffness": 200,
+    "damping": 4,
+    "effort_limit": 360,
+    "armature": 0.01,
+    "control_range": [
+      -2.827,
+      2.827
+    ],
+    "velocity_limit": 20.0,
+    "position_limit": [
+      -2.827,
+      2.827
+    ]
+  },
+  "right_hip_yaw_joint": {
+    "source_actuator_joint": "right_hip_yaw_joint",
+    "stiffness": 200,
+    "damping": 4,
+    "effort_limit": 360,
+    "armature": 0.01,
+    "control_range": [
+      -2.827,
+      2.827
+    ],
+    "velocity_limit": 20.0,
+    "position_limit": [
+      -2.827,
+      2.827
+    ]
+  },
+  "waist_pitch_joint": {
+    "source_actuator_joint": "torso_constraint_L_joint",
+    "stiffness": 150,
+    "damping": 3,
+    "effort_limit": 120,
+    "armature": 0.01,
+    "control_range": [
+      -0.43633,
+      0.5236
+    ],
+    "velocity_limit": 28.375,
+    "position_limit": [
+      -0.43633,
+      0.5236
+    ]
+  },
+  "left_knee_joint": {
+    "source_actuator_joint": "left_knee_motor_joint",
+    "stiffness": 200,
+    "damping": 4,
+    "effort_limit": 360,
+    "armature": 0.01,
+    "control_range": [
+      -0.08725,
+      2.53025
+    ],
+    "velocity_limit": 20.0,
+    "position_limit": [
+      -0.08725,
+      2.53025
+    ]
+  },
+  "right_knee_joint": {
+    "source_actuator_joint": "right_knee_motor_joint",
+    "stiffness": 200,
+    "damping": 4,
+    "effort_limit": 360,
+    "armature": 0.01,
+    "control_range": [
+      -0.08725,
+      2.53025
+    ],
+    "velocity_limit": 20.0,
+    "position_limit": [
+      -0.08725,
+      2.53025
+    ]
+  },
+  "left_shoulder_pitch_joint": {
+    "source_actuator_joint": "left_shoulder_pitch_joint",
+    "stiffness": 40,
+    "damping": 2,
+    "effort_limit": 54,
+    "armature": 0.01,
+    "control_range": [
+      -2.61799,
+      1.8326
+    ],
+    "velocity_limit": 21.9,
+    "position_limit": [
+      -2.61799,
+      1.8326
+    ]
+  },
+  "right_shoulder_pitch_joint": {
+    "source_actuator_joint": "right_shoulder_pitch_joint",
+    "stiffness": 40,
+    "damping": 2,
+    "effort_limit": 54,
+    "armature": 0.01,
+    "control_range": [
+      -2.61799,
+      1.8326
+    ],
+    "velocity_limit": 21.9,
+    "position_limit": [
+      -2.61799,
+      1.8326
+    ]
+  },
+  "left_ankle_roll_joint": {
+    "source_actuator_joint": "left_ankle_roll_joint",
+    "stiffness": 40,
+    "damping": 2,
+    "effort_limit": 19,
+    "armature": 0.01,
+    "control_range": [
+      -0.349066,
+      0.296706
+    ],
+    "velocity_limit": 100.7,
+    "position_limit": [
+      -0.349066,
+      0.296706
+    ]
+  },
+  "right_ankle_roll_joint": {
+    "source_actuator_joint": "right_ankle_roll_joint",
+    "stiffness": 40,
+    "damping": 2,
+    "effort_limit": 19,
+    "armature": 0.01,
+    "control_range": [
+      -0.296706,
+      0.349066
+    ],
+    "velocity_limit": 100.7,
+    "position_limit": [
+      -0.296706,
+      0.349066
+    ]
+  },
+  "left_shoulder_roll_joint": {
+    "source_actuator_joint": "left_shoulder_roll_joint",
+    "stiffness": 40,
+    "damping": 2,
+    "effort_limit": 54,
+    "armature": 0.01,
+    "control_range": [
+      -0.516617,
+      2.63545
+    ],
+    "velocity_limit": 18.7,
+    "position_limit": [
+      -0.516617,
+      2.63545
+    ]
+  },
+  "right_shoulder_roll_joint": {
+    "source_actuator_joint": "right_shoulder_roll_joint",
+    "stiffness": 40,
+    "damping": 2,
+    "effort_limit": 54,
+    "armature": 0.01,
+    "control_range": [
+      -2.63545,
+      0.516617
+    ],
+    "velocity_limit": 18.7,
+    "position_limit": [
+      -2.63545,
+      0.516617
+    ]
+  },
+  "left_ankle_pitch_joint": {
+    "source_actuator_joint": "left_ankle_A_joint",
+    "stiffness": 40,
+    "damping": 2,
+    "effort_limit": 105.6,
+    "armature": 0.01,
+    "control_range": [
+      -1.13446,
+      0.610865
+    ],
+    "velocity_limit": 28.61,
+    "position_limit": [
+      -1.13446,
+      0.610865
+    ]
+  },
+  "right_ankle_pitch_joint": {
+    "source_actuator_joint": "right_ankle_A_joint",
+    "stiffness": 40,
+    "damping": 2,
+    "effort_limit": 105.6,
+    "armature": 0.01,
+    "control_range": [
+      -1.13446,
+      0.610865
+    ],
+    "velocity_limit": 28.61,
+    "position_limit": [
+      -1.13446,
+      0.610865
+    ]
+  },
+  "left_shoulder_yaw_joint": {
+    "source_actuator_joint": "left_shoulder_yaw_joint",
+    "stiffness": 40,
+    "damping": 2,
+    "effort_limit": 54,
+    "armature": 0.01,
+    "control_range": [
+      -2.61799,
+      2.61799
+    ],
+    "velocity_limit": 18.7,
+    "position_limit": [
+      -2.61799,
+      2.61799
+    ]
+  },
+  "right_shoulder_yaw_joint": {
+    "source_actuator_joint": "right_shoulder_yaw_joint",
+    "stiffness": 40,
+    "damping": 2,
+    "effort_limit": 54,
+    "armature": 0.01,
+    "control_range": [
+      -2.61799,
+      2.61799
+    ],
+    "velocity_limit": 18.7,
+    "position_limit": [
+      -2.61799,
+      2.61799
+    ]
+  },
+  "left_elbow_joint": {
+    "source_actuator_joint": "left_elbow_joint",
+    "stiffness": 40,
+    "damping": 2,
+    "effort_limit": 54,
+    "armature": 0.01,
+    "control_range": [
+      -0.986111,
+      3.07178
+    ],
+    "velocity_limit": 18.7,
+    "position_limit": [
+      -0.986111,
+      3.07178
+    ]
+  },
+  "right_elbow_joint": {
+    "source_actuator_joint": "right_elbow_joint",
+    "stiffness": 40,
+    "damping": 2,
+    "effort_limit": 54,
+    "armature": 0.01,
+    "control_range": [
+      -0.986111,
+      3.07178
+    ],
+    "velocity_limit": 18.7,
+    "position_limit": [
+      -0.986111,
+      3.07178
+    ]
+  },
+  "left_wrist_roll_joint": {
+    "source_actuator_joint": "left_wrist_roll_joint",
+    "stiffness": 40,
+    "damping": 2,
+    "effort_limit": 54,
+    "armature": 0.01,
+    "control_range": [
+      -2.61799,
+      2.61799
+    ],
+    "velocity_limit": 18.7,
+    "position_limit": [
+      -2.61799,
+      2.61799
+    ]
+  },
+  "right_wrist_roll_joint": {
+    "source_actuator_joint": "right_wrist_roll_joint",
+    "stiffness": 40,
+    "damping": 2,
+    "effort_limit": 54,
+    "armature": 0.01,
+    "control_range": [
+      -2.61799,
+      2.61799
+    ],
+    "velocity_limit": 18.7,
+    "position_limit": [
+      -2.61799,
+      2.61799
+    ]
+  },
+  "left_wrist_pitch_joint": {
+    "source_actuator_joint": "left_wrist_pitch_joint",
+    "stiffness": 20,
+    "damping": 1,
+    "effort_limit": 25,
+    "armature": 0.01,
+    "control_range": [
+      -0.436332,
+      0.436332
+    ],
+    "velocity_limit": 37.7,
+    "position_limit": [
+      -0.436332,
+      0.436332
+    ]
+  },
+  "right_wrist_pitch_joint": {
+    "source_actuator_joint": "right_wrist_pitch_joint",
+    "stiffness": 20,
+    "damping": 1,
+    "effort_limit": 25,
+    "armature": 0.01,
+    "control_range": [
+      -0.436332,
+      0.436332
+    ],
+    "velocity_limit": 37.7,
+    "position_limit": [
+      -0.436332,
+      0.436332
+    ]
+  },
+  "left_wrist_yaw_joint": {
+    "source_actuator_joint": "left_wrist_yaw_joint",
+    "stiffness": 20,
+    "damping": 1,
+    "effort_limit": 25,
+    "armature": 0.01,
+    "control_range": [
+      -1.22173,
+      1.22173
+    ],
+    "velocity_limit": 37.7,
+    "position_limit": [
+      -1.22173,
+      1.22173
+    ]
+  },
+  "right_wrist_yaw_joint": {
+    "source_actuator_joint": "right_wrist_yaw_joint",
+    "stiffness": 20,
+    "damping": 1,
+    "effort_limit": 25,
+    "armature": 0.01,
+    "control_range": [
+      -1.22173,
+      1.22173
+    ],
+    "velocity_limit": 37.7,
+    "position_limit": [
+      -1.22173,
+      1.22173
+    ]
+  },
+  "dex5_left_Yaw_11L": {
+    "source_actuator_joint": "dex5_left_Yaw_11L",
+    "stiffness": 3.94784176044,
+    "damping": 0.251327412287,
+    "effort_limit": 0.93,
+    "armature": 0.001,
+    "control_range": [
+      -0.5867,
+      0.6803
+    ],
+    "velocity_limit": 4.18,
+    "position_limit": [
+      -0.5867,
+      0.6803
+    ]
+  },
+  "dex5_left_Roll_21L": {
+    "source_actuator_joint": "dex5_left_Roll_21L",
+    "stiffness": 3.94784176044,
+    "damping": 0.251327412287,
+    "effort_limit": 0.93,
+    "armature": 0.001,
+    "control_range": [
+      -0.38397,
+      0.38397
+    ],
+    "velocity_limit": 0.76794,
+    "position_limit": [
+      -0.38397,
+      0.38397
+    ]
+  },
+  "dex5_left_Roll_31L": {
+    "source_actuator_joint": "dex5_left_Roll_31L",
+    "stiffness": 3.94784176044,
+    "damping": 0.251327412287,
+    "effort_limit": 0.93,
+    "armature": 0.001,
+    "control_range": [
+      -0.38397,
+      0.38397
+    ],
+    "velocity_limit": 0.76794,
+    "position_limit": [
+      -0.38397,
+      0.38397
+    ]
+  },
+  "dex5_left_Link_41L": {
+    "source_actuator_joint": "dex5_left_Link_41L",
+    "stiffness": 3.94784176044,
+    "damping": 0.251327412287,
+    "effort_limit": 0.93,
+    "armature": 0.001,
+    "control_range": [
+      -0.38397,
+      0.38397
+    ],
+    "velocity_limit": 0.76794,
+    "position_limit": [
+      -0.38397,
+      0.38397
+    ]
+  },
+  "dex5_left_Roll_51L": {
+    "source_actuator_joint": "dex5_left_Roll_51L",
+    "stiffness": 3.94784176044,
+    "damping": 0.251327412287,
+    "effort_limit": 0.93,
+    "armature": 0.001,
+    "control_range": [
+      -0.38397,
+      0.38397
+    ],
+    "velocity_limit": 0.767944858,
+    "position_limit": [
+      -0.38397,
+      0.38397
+    ]
+  },
+  "dex5_left_Roll_12L": {
+    "source_actuator_joint": "dex5_left_Roll_12L",
+    "stiffness": 3.94784176044,
+    "damping": 0.251327412287,
+    "effort_limit": 0.93,
+    "armature": 0.001,
+    "control_range": [
+      -1.8151,
+      0.0
+    ],
+    "velocity_limit": 4.18,
+    "position_limit": [
+      -1.8151,
+      0.0
+    ]
+  },
+  "dex5_left_Pitch_22L": {
+    "source_actuator_joint": "dex5_left_Pitch_22L",
+    "stiffness": 3.94784176044,
+    "damping": 0.251327412287,
+    "effort_limit": 0.93,
+    "armature": 0.001,
+    "control_range": [
+      0.0,
+      1.5708
+    ],
+    "velocity_limit": 3.1416,
+    "position_limit": [
+      0.0,
+      1.5708
+    ]
+  },
+  "dex5_left_Pitch_32L": {
+    "source_actuator_joint": "dex5_left_Pitch_32L",
+    "stiffness": 3.94784176044,
+    "damping": 0.251327412287,
+    "effort_limit": 0.93,
+    "armature": 0.001,
+    "control_range": [
+      0.0,
+      1.5708
+    ],
+    "velocity_limit": 3.1416,
+    "position_limit": [
+      0.0,
+      1.5708
+    ]
+  },
+  "dex5_left_Pitch_42L": {
+    "source_actuator_joint": "dex5_left_Pitch_42L",
+    "stiffness": 3.94784176044,
+    "damping": 0.251327412287,
+    "effort_limit": 0.93,
+    "armature": 0.001,
+    "control_range": [
+      0.0,
+      1.5708
+    ],
+    "velocity_limit": 3.1416,
+    "position_limit": [
+      0.0,
+      1.5708
+    ]
+  },
+  "dex5_left_Pitch_52L": {
+    "source_actuator_joint": "dex5_left_Pitch_52L",
+    "stiffness": 3.94784176044,
+    "damping": 0.251327412287,
+    "effort_limit": 0.93,
+    "armature": 0.001,
+    "control_range": [
+      0.0,
+      1.5708
+    ],
+    "velocity_limit": 3.1416,
+    "position_limit": [
+      0.0,
+      1.5708
+    ]
+  },
+  "dex5_left_Pitch_13L": {
+    "source_actuator_joint": "dex5_left_Pitch_13L",
+    "stiffness": 3.94784176044,
+    "damping": 0.251327412287,
+    "effort_limit": 0.93,
+    "armature": 0.001,
+    "control_range": [
+      0.0,
+      1.7652
+    ],
+    "velocity_limit": 4.18,
+    "position_limit": [
+      0.0,
+      1.7652
+    ]
+  },
+  "dex5_left_Pitch_23L": {
+    "source_actuator_joint": "dex5_left_Pitch_23L",
+    "stiffness": 3.94784176044,
+    "damping": 0.251327412287,
+    "effort_limit": 0.93,
+    "armature": 0.001,
+    "control_range": [
+      0.0,
+      1.68424
+    ],
+    "velocity_limit": 3.3685,
+    "position_limit": [
+      0.0,
+      1.684242699
+    ]
+  },
+  "dex5_left_Pitch_33L": {
+    "source_actuator_joint": "dex5_left_Pitch_33L",
+    "stiffness": 3.94784176044,
+    "damping": 0.251327412287,
+    "effort_limit": 0.93,
+    "armature": 0.001,
+    "control_range": [
+      0.0,
+      1.68424
+    ],
+    "velocity_limit": 3.3685,
+    "position_limit": [
+      0.0,
+      1.684242699
+    ]
+  },
+  "dex5_left_Pitch_43L": {
+    "source_actuator_joint": "dex5_left_Pitch_43L",
+    "stiffness": 3.94784176044,
+    "damping": 0.251327412287,
+    "effort_limit": 0.93,
+    "armature": 0.001,
+    "control_range": [
+      0.0,
+      1.68424
+    ],
+    "velocity_limit": 3.3685,
+    "position_limit": [
+      0.0,
+      1.684242699
+    ]
+  },
+  "dex5_left_Pitch_53L": {
+    "source_actuator_joint": "dex5_left_Pitch_53L",
+    "stiffness": 3.94784176044,
+    "damping": 0.251327412287,
+    "effort_limit": 0.93,
+    "armature": 0.001,
+    "control_range": [
+      0.0,
+      1.68424
+    ],
+    "velocity_limit": 3.3685,
+    "position_limit": [
+      0.0,
+      1.684242699
+    ]
+  },
+  "dex5_left_Pitch_14L": {
+    "source_actuator_joint": "dex5_left_Pitch_14L",
+    "stiffness": 3.94784176044,
+    "damping": 0.251327412287,
+    "effort_limit": 0.93,
+    "armature": 0.001,
+    "control_range": [
+      0.0,
+      1.6406
+    ],
+    "velocity_limit": 4.18,
+    "position_limit": [
+      0.0,
+      1.6406
+    ]
+  },
+  "dex5_left_Pitch_24L": {
+    "source_actuator_joint": "dex5_left_Pitch_23L",
+    "stiffness": 3.94784176044,
+    "damping": 0.251327412287,
+    "effort_limit": 0.93,
+    "armature": 0.001,
+    "control_range": [
+      0.0,
+      1.68424
+    ],
+    "mimic_target": true,
+    "mimic_multiplier": 0.8526315789473684,
+    "mimic_offset": 0.0,
+    "velocity_limit": 2.7925,
+    "position_limit": [
+      0.0,
+      1.3963
+    ]
+  },
+  "dex5_left_Pitch_34L": {
+    "source_actuator_joint": "dex5_left_Pitch_33L",
+    "stiffness": 3.94784176044,
+    "damping": 0.251327412287,
+    "effort_limit": 0.93,
+    "armature": 0.001,
+    "control_range": [
+      0.0,
+      1.68424
+    ],
+    "mimic_target": true,
+    "mimic_multiplier": 0.8526315789473684,
+    "mimic_offset": 0.0,
+    "velocity_limit": 2.7925,
+    "position_limit": [
+      0.0,
+      1.3963
+    ]
+  },
+  "dex5_left_Pitch_44L": {
+    "source_actuator_joint": "dex5_left_Pitch_43L",
+    "stiffness": 3.94784176044,
+    "damping": 0.251327412287,
+    "effort_limit": 0.93,
+    "armature": 0.001,
+    "control_range": [
+      0.0,
+      1.68424
+    ],
+    "mimic_target": true,
+    "mimic_multiplier": 0.8526315789473684,
+    "mimic_offset": 0.0,
+    "velocity_limit": 2.7925,
+    "position_limit": [
+      0.0,
+      1.3963
+    ]
+  },
+  "dex5_left_Pitch_54L": {
+    "source_actuator_joint": "dex5_left_Pitch_53L",
+    "stiffness": 3.94784176044,
+    "damping": 0.251327412287,
+    "effort_limit": 0.93,
+    "armature": 0.001,
+    "control_range": [
+      0.0,
+      1.68424
+    ],
+    "mimic_target": true,
+    "mimic_multiplier": 0.8526315789473684,
+    "mimic_offset": 0.0,
+    "velocity_limit": 2.7925,
+    "position_limit": [
+      0.0,
+      1.3963
+    ]
+  },
+  "dex5_right_Yaw_11R": {
+    "source_actuator_joint": "dex5_right_Yaw_11R",
+    "stiffness": 3.94784176044,
+    "damping": 0.251327412287,
+    "effort_limit": 0.93,
+    "armature": 0.001,
+    "control_range": [
+      -0.5867,
+      0.6803
+    ],
+    "velocity_limit": 4.18,
+    "position_limit": [
+      -0.5867,
+      0.6803
+    ]
+  },
+  "dex5_right_Roll_21R": {
+    "source_actuator_joint": "dex5_right_Roll_21R",
+    "stiffness": 3.94784176044,
+    "damping": 0.251327412287,
+    "effort_limit": 0.93,
+    "armature": 0.001,
+    "control_range": [
+      -0.38397,
+      0.38397
+    ],
+    "velocity_limit": 0.76794,
+    "position_limit": [
+      -0.38397,
+      0.38397
+    ]
+  },
+  "dex5_right_Roll_31R": {
+    "source_actuator_joint": "dex5_right_Roll_31R",
+    "stiffness": 3.94784176044,
+    "damping": 0.251327412287,
+    "effort_limit": 0.93,
+    "armature": 0.001,
+    "control_range": [
+      -0.38397,
+      0.38397
+    ],
+    "velocity_limit": 0.76794,
+    "position_limit": [
+      -0.38397,
+      0.38397
+    ]
+  },
+  "dex5_right_Roll_41R": {
+    "source_actuator_joint": "dex5_right_Roll_41R",
+    "stiffness": 3.94784176044,
+    "damping": 0.251327412287,
+    "effort_limit": 0.93,
+    "armature": 0.001,
+    "control_range": [
+      -0.38397,
+      0.38397
+    ],
+    "velocity_limit": 0.76794,
+    "position_limit": [
+      -0.38397,
+      0.38397
+    ]
+  },
+  "dex5_right_Roll_51R": {
+    "source_actuator_joint": "dex5_right_Roll_51R",
+    "stiffness": 3.94784176044,
+    "damping": 0.251327412287,
+    "effort_limit": 0.93,
+    "armature": 0.001,
+    "control_range": [
+      -0.38397,
+      0.38397
+    ],
+    "velocity_limit": 0.767944858,
+    "position_limit": [
+      -0.38397,
+      0.38397
+    ]
+  },
+  "dex5_right_Roll_12R": {
+    "source_actuator_joint": "dex5_right_Roll_12R",
+    "stiffness": 3.94784176044,
+    "damping": 0.251327412287,
+    "effort_limit": 0.93,
+    "armature": 0.001,
+    "control_range": [
+      0.0,
+      1.8151
+    ],
+    "velocity_limit": 4.18,
+    "position_limit": [
+      0.0,
+      1.8151
+    ]
+  },
+  "dex5_right_Pitch_22R": {
+    "source_actuator_joint": "dex5_right_Pitch_22R",
+    "stiffness": 3.94784176044,
+    "damping": 0.251327412287,
+    "effort_limit": 0.93,
+    "armature": 0.001,
+    "control_range": [
+      0.0,
+      1.5708
+    ],
+    "velocity_limit": 3.1415926,
+    "position_limit": [
+      0.0,
+      1.5707963
+    ]
+  },
+  "dex5_right_Pitch_32R": {
+    "source_actuator_joint": "dex5_right_Pitch_32R",
+    "stiffness": 3.94784176044,
+    "damping": 0.251327412287,
+    "effort_limit": 0.93,
+    "armature": 0.001,
+    "control_range": [
+      0.0,
+      1.5708
+    ],
+    "velocity_limit": 3.1415926,
+    "position_limit": [
+      0.0,
+      1.5707963
+    ]
+  },
+  "dex5_right_Pitch_42R": {
+    "source_actuator_joint": "dex5_right_Pitch_42R",
+    "stiffness": 3.94784176044,
+    "damping": 0.251327412287,
+    "effort_limit": 0.93,
+    "armature": 0.001,
+    "control_range": [
+      0.0,
+      1.5708
+    ],
+    "velocity_limit": 3.1415926,
+    "position_limit": [
+      0.0,
+      1.5708
+    ]
+  },
+  "dex5_right_Pitch_52R": {
+    "source_actuator_joint": "dex5_right_Pitch_52R",
+    "stiffness": 3.94784176044,
+    "damping": 0.251327412287,
+    "effort_limit": 0.93,
+    "armature": 0.001,
+    "control_range": [
+      0.0,
+      1.5708
+    ],
+    "velocity_limit": 3.1416,
+    "position_limit": [
+      0.0,
+      1.5708
+    ]
+  },
+  "dex5_right_Pitch_13R": {
+    "source_actuator_joint": "dex5_right_Pitch_13R",
+    "stiffness": 3.94784176044,
+    "damping": 0.251327412287,
+    "effort_limit": 0.93,
+    "armature": 0.001,
+    "control_range": [
+      0.0,
+      1.76523
+    ],
+    "velocity_limit": 4.18,
+    "position_limit": [
+      0.0,
+      1.765226
+    ]
+  },
+  "dex5_right_Pitch_23R": {
+    "source_actuator_joint": "dex5_right_Pitch_23R",
+    "stiffness": 3.94784176044,
+    "damping": 0.251327412287,
+    "effort_limit": 0.93,
+    "armature": 0.001,
+    "control_range": [
+      0.0,
+      1.68424
+    ],
+    "velocity_limit": 3.368485398,
+    "position_limit": [
+      0.0,
+      1.684242699
+    ]
+  },
+  "dex5_right_Pitch_33R": {
+    "source_actuator_joint": "dex5_right_Pitch_33R",
+    "stiffness": 3.94784176044,
+    "damping": 0.251327412287,
+    "effort_limit": 0.93,
+    "armature": 0.001,
+    "control_range": [
+      0.0,
+      1.68424
+    ],
+    "velocity_limit": 3.368485398,
+    "position_limit": [
+      0.0,
+      1.684242699
+    ]
+  },
+  "dex5_right_Pitch_43R": {
+    "source_actuator_joint": "dex5_right_Pitch_43R",
+    "stiffness": 3.94784176044,
+    "damping": 0.251327412287,
+    "effort_limit": 0.93,
+    "armature": 0.001,
+    "control_range": [
+      0.0,
+      1.6842
+    ],
+    "velocity_limit": 3.368485398,
+    "position_limit": [
+      0.0,
+      1.6842
+    ]
+  },
+  "dex5_right_Pitch_53R": {
+    "source_actuator_joint": "dex5_right_Pitch_53R",
+    "stiffness": 3.94784176044,
+    "damping": 0.251327412287,
+    "effort_limit": 0.93,
+    "armature": 0.001,
+    "control_range": [
+      0.0,
+      1.6842
+    ],
+    "velocity_limit": 3.3685,
+    "position_limit": [
+      0.0,
+      1.6842
+    ]
+  },
+  "dex5_right_Pitch_14R": {
+    "source_actuator_joint": "dex5_right_Pitch_14R",
+    "stiffness": 3.94784176044,
+    "damping": 0.251327412287,
+    "effort_limit": 0.93,
+    "armature": 0.001,
+    "control_range": [
+      0.0,
+      1.6406
+    ],
+    "velocity_limit": 4.18,
+    "position_limit": [
+      0.0,
+      1.6406
+    ]
+  },
+  "dex5_right_Pitch_24R": {
+    "source_actuator_joint": "dex5_right_Pitch_23R",
+    "stiffness": 3.94784176044,
+    "damping": 0.251327412287,
+    "effort_limit": 0.93,
+    "armature": 0.001,
+    "control_range": [
+      0.0,
+      1.68424
+    ],
+    "mimic_target": true,
+    "mimic_multiplier": 0.8526315789473684,
+    "mimic_offset": 0.0,
+    "velocity_limit": 2.792526756,
+    "position_limit": [
+      0.0,
+      1.396263378
+    ]
+  },
+  "dex5_right_Pitch_34R": {
+    "source_actuator_joint": "dex5_right_Pitch_33R",
+    "stiffness": 3.94784176044,
+    "damping": 0.251327412287,
+    "effort_limit": 0.93,
+    "armature": 0.001,
+    "control_range": [
+      0.0,
+      1.68424
+    ],
+    "mimic_target": true,
+    "mimic_multiplier": 0.8526315789473684,
+    "mimic_offset": 0.0,
+    "velocity_limit": 2.792526756,
+    "position_limit": [
+      0.0,
+      1.396263378
+    ]
+  },
+  "dex5_right_Pitch_44R": {
+    "source_actuator_joint": "dex5_right_Pitch_43R",
+    "stiffness": 3.94784176044,
+    "damping": 0.251327412287,
+    "effort_limit": 0.93,
+    "armature": 0.001,
+    "control_range": [
+      0.0,
+      1.6842
+    ],
+    "mimic_target": true,
+    "mimic_multiplier": 0.8526315789473684,
+    "mimic_offset": 0.0,
+    "velocity_limit": 2.7925,
+    "position_limit": [
+      0.0,
+      1.3963
+    ]
+  },
+  "dex5_right_Pitch_54R": {
+    "source_actuator_joint": "dex5_right_Pitch_53R",
+    "stiffness": 3.94784176044,
+    "damping": 0.251327412287,
+    "effort_limit": 0.93,
+    "armature": 0.001,
+    "control_range": [
+      0.0,
+      1.6842
+    ],
+    "mimic_target": true,
+    "mimic_multiplier": 0.8526315789473684,
+    "mimic_offset": 0.0,
+    "velocity_limit": 2.7925,
+    "position_limit": [
+      0.0,
+      1.3963
+    ]
+  }
+}

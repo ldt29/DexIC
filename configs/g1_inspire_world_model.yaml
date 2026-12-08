@@ -1,0 +1,38 @@
+# DexIC Differentiable World-Model Training Configuration (Unitree G1 + Inspire)
+robot: g1_inspire
+active_dofs: 41          # 29 body + 12 active finger joints
+coupled_finger_dofs: 12  # mimic-coupled Inspire finger joints
+control_hz: 50
+physics_substeps: 4      # 5 ms physics substeps (200 Hz)
+
+simulation:
+  num_envs: 128
+  max_episode_steps: 500
+
+world_model:
+  hidden_dims: [2048, 2048, 2048]
+  activation: silu
+  layer_norm: true
+  prediction_horizon_k: 8
+
+policy_optimization:
+  algorithm: shac
+  imagination_horizon: 32
+  gamma: 0.99
+  lr: 3.0e-4
+  wm_batch_size: 256
+  pi_batch_size: 256
+  obs_history_steps: 10
+  goal_lookahead_steps: 10
+  amp: bf16
+
+categories:
+  - floorlamp
+  - largebox
+  - smallbox
+  - tripod
+  - woodchair
+  - clothesstand
+  - largetable
+  - smalltable
+  - whitechair
